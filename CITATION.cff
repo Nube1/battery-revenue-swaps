@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: If you use this code, please cite it as below.
 type: software
 title: "Replication code for: Dispatch Policy, Control and Tail Risk in the Pricing of Battery Revenue Swaps"
-version: 1.2.1
-date-released: 2026-12-25
+version: 1.2.2
+date-released: 2026-12-26
 license: MIT
 authors:
   - name: "Anonymous authors (withheld for double-blind peer review)"

@@ -4,7 +4,7 @@ Code and results for **"Dispatch Policy, Control and Tail Risk in the Pricing of
 
 The repository has two parts: a synthetic ten-year experiment, and an out-of-sample test on observed prices from five Australian regions and Great Britain. The simulated inputs are included here. The observed prices are not, because they belong to AEMO and Elexon; `data/prices/README.md` gives the sources, the terms and the commands that rebuild the files.
 
-The current manuscript reports the synthetic experiment only. The observed-price test is an addition that the manuscript does not report; its tables and figure are numbered here as Tables 10 and 11 and Figure 4.
+The manuscript reports both parts. The observed-price test is its Section 9, with Tables 10 and 11 and Figure 4.
 
 ## Requirements
 
@@ -38,6 +38,7 @@ This simulates the price paths, solves every dispatch policy, runs the robustnes
 
 - **Full rerun.** For version 1.2.0, with the price files present, the saved results were deleted and `make all WORKERS=2` was run on a two-core Linux machine. All 4,718 published values were reproduced; the largest relative difference was 3.5e-14. The twelve tests passed.
 - **Tables.** The rerun rewrote `tables/` without changing a byte. The twelve files that the manuscript uses (`macros.tex` and eleven tables) are identical to the tables and in-text numbers in the manuscript.
+- **Observed-price test.** For version 1.2.2, with the price files present, `make markets` was rerun on a two-core Linux machine. It reproduced `results/markets.json`, and `make verify` found no difference in the 4,718 published values. The rows of `tables/markets.tex` and `tables/markets_sensitivity.tex` are identical to Tables 10 and 11 of the manuscript, and `figures/markets.pdf` is its Figure 4.
 - **Independent check.** `scripts/independent_check.py` was written from Section 7 and Appendix A of the paper. It does not import the project code or use the C++ solver. It recomputes the six "Exact adapted" values of Table B.1, the annuity and the exact adapted break-even rate, and agrees with the published values to rounding error. These are the numbers that do not depend on simulated price paths.
 
 The independent check covers the dynamic programme and its inputs. It does not cover the simulated paths, the contract assembly or the risk calculations, which the unit tests and the full rerun cover.
