@@ -1,0 +1,470 @@
+{
+  "spike_sensitivity": [
+    {
+      "rates": {
+        "optimal": 149149.7124905783,
+        "perfect_foresight": 179206.31018517446,
+        "spike_blind": 149149.7124905783,
+        "clock": 127419.82350604018
+      },
+      "pf_premium": 0.20151964889972418,
+      "clock_gap": -0.14569179264030285,
+      "spike_blind_gap": 0.0,
+      "spike_multiplier": 0.0
+    },
+    {
+      "rates": {
+        "optimal": 189794.08382075446,
+        "perfect_foresight": 227481.25559836446,
+        "spike_blind": 189080.1258820921,
+        "clock": 149254.5368012937
+      },
+      "pf_premium": 0.19856873838703293,
+      "clock_gap": -0.21359752740104987,
+      "spike_blind_gap": -0.0037617502310378637,
+      "spike_multiplier": 0.5
+    },
+    {
+      "rates": {
+        "optimal": 233137.23706156327,
+        "perfect_foresight": 277011.4424991526,
+        "spike_blind": 230370.99539601503,
+        "clock": 173843.01129430527
+      },
+      "pf_premium": 0.1881904666563572,
+      "clock_gap": -0.2543318541241891,
+      "spike_blind_gap": -0.011865293165577717,
+      "spike_multiplier": 1.0
+    },
+    {
+      "rates": {
+        "optimal": 313228.1173277003,
+        "perfect_foresight": 367665.2759457791,
+        "spike_blind": 304926.45688568696,
+        "clock": 215269.89722772452
+      },
+      "pf_premium": 0.17379397189022616,
+      "clock_gap": -0.3127376333124384,
+      "spike_blind_gap": -0.026503560768550427,
+      "spike_multiplier": 2.0
+    }
+  ],
+  "integrated_owner_menu": [
+    {
+      "structure": "gross",
+      "lambda": 0.25,
+      "kappa": 0.0,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.5,
+      "policy_effective_wear": "40.0",
+      "Kmin": 117187.81240926689,
+      "Kmax": 128826.55216649178,
+      "owner_gain_rate": 11638.739757224888
+    },
+    {
+      "structure": "gross",
+      "lambda": 0.25,
+      "kappa": 0.1,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.5,
+      "policy_effective_wear": "40.0",
+      "Kmin": 117187.81240926689,
+      "Kmax": 123030.70443721348,
+      "owner_gain_rate": 5842.8920279465965
+    },
+    {
+      "structure": "gross",
+      "lambda": 0.25,
+      "kappa": 0.25,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.25,
+      "policy_effective_wear": "26.66666667",
+      "Kmin": 59373.92425769716,
+      "Kmax": 60291.3349699429,
+      "owner_gain_rate": 917.4107122457426
+    },
+    {
+      "structure": "net_margin",
+      "lambda": 0.25,
+      "kappa": 0.0,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.9,
+      "policy_effective_wear": "20.0",
+      "Kmin": 183437.67397899862,
+      "Kmax": 209823.51335540693,
+      "owner_gain_rate": 26385.839376408316
+    },
+    {
+      "structure": "net_margin",
+      "lambda": 0.25,
+      "kappa": 0.1,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.9,
+      "policy_effective_wear": "20.0",
+      "Kmin": 183437.67397899862,
+      "Kmax": 200228.66267307661,
+      "owner_gain_rate": 16790.988694077998
+    },
+    {
+      "structure": "net_margin",
+      "lambda": 0.25,
+      "kappa": 0.25,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.9,
+      "policy_effective_wear": "20.0",
+      "Kmin": 183437.67397899862,
+      "Kmax": 188714.84185428027,
+      "owner_gain_rate": 5277.1678752816515
+    },
+    {
+      "structure": "clock_benchmark",
+      "lambda": 0.25,
+      "kappa": 0.0,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 1.0,
+      "policy_effective_wear": "20.0",
+      "Kmin": 152688.09730655386,
+      "Kmax": 173843.01129430527,
+      "owner_gain_rate": 21154.91398775141
+    },
+    {
+      "structure": "clock_benchmark",
+      "lambda": 0.25,
+      "kappa": 0.1,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 1.0,
+      "policy_effective_wear": "20.0",
+      "Kmin": 152688.09730655386,
+      "Kmax": 165897.15930700288,
+      "owner_gain_rate": 13209.06200044902
+    },
+    {
+      "structure": "clock_benchmark",
+      "lambda": 0.25,
+      "kappa": 0.25,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 1.0,
+      "policy_effective_wear": "20.0",
+      "Kmin": 152688.09730655386,
+      "Kmax": 156362.13692224005,
+      "owner_gain_rate": 3674.039615686197
+    },
+    {
+      "structure": "pf_benchmark",
+      "lambda": 0.25,
+      "kappa": 0.0,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.8,
+      "policy_effective_wear": "20.0",
+      "Kmin": 194446.38409369887,
+      "Kmax": 221609.15399932204,
+      "owner_gain_rate": 27162.769905623165
+    },
+    {
+      "structure": "pf_benchmark",
+      "lambda": 0.25,
+      "kappa": 0.1,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.8,
+      "policy_effective_wear": "20.0",
+      "Kmin": 194446.38409369887,
+      "Kmax": 211623.47514063344,
+      "owner_gain_rate": 17177.09104693457
+    },
+    {
+      "structure": "pf_benchmark",
+      "lambda": 0.25,
+      "kappa": 0.25,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.8,
+      "policy_effective_wear": "20.0",
+      "Kmin": 194446.38409369887,
+      "Kmax": 199640.6605102072,
+      "owner_gain_rate": 5194.276416508335
+    },
+    {
+      "structure": "gross",
+      "lambda": 0.5,
+      "kappa": 0.0,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.7,
+      "policy_effective_wear": "66.66666667",
+      "Kmin": 138366.63782110478,
+      "Kmax": 165785.8789445434,
+      "owner_gain_rate": 27419.24112343861
+    },
+    {
+      "structure": "gross",
+      "lambda": 0.5,
+      "kappa": 0.1,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.5,
+      "policy_effective_wear": "40.0",
+      "Kmin": 101420.40812644214,
+      "Kmax": 123030.70443721348,
+      "owner_gain_rate": 21610.296310771344
+    },
+    {
+      "structure": "gross",
+      "lambda": 0.5,
+      "kappa": 0.25,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.5,
+      "policy_effective_wear": "40.0",
+      "Kmin": 101420.40812644214,
+      "Kmax": 116075.68716207959,
+      "owner_gain_rate": 14655.279035637446
+    },
+    {
+      "structure": "net_margin",
+      "lambda": 0.5,
+      "kappa": 0.0,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.9,
+      "policy_effective_wear": "20.0",
+      "Kmin": 157051.83460259033,
+      "Kmax": 209823.51335540693,
+      "owner_gain_rate": 52771.6787528166
+    },
+    {
+      "structure": "net_margin",
+      "lambda": 0.5,
+      "kappa": 0.1,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.9,
+      "policy_effective_wear": "20.0",
+      "Kmin": 157051.83460259033,
+      "Kmax": 200228.66267307661,
+      "owner_gain_rate": 43176.828070486285
+    },
+    {
+      "structure": "net_margin",
+      "lambda": 0.5,
+      "kappa": 0.25,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.9,
+      "policy_effective_wear": "20.0",
+      "Kmin": 157051.83460259033,
+      "Kmax": 188714.84185428027,
+      "owner_gain_rate": 31663.007251689938
+    },
+    {
+      "structure": "clock_benchmark",
+      "lambda": 0.5,
+      "kappa": 0.0,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 1.0,
+      "policy_effective_wear": "20.0",
+      "Kmin": 131533.1833188025,
+      "Kmax": 173843.01129430527,
+      "owner_gain_rate": 42309.82797550276
+    },
+    {
+      "structure": "clock_benchmark",
+      "lambda": 0.5,
+      "kappa": 0.1,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 1.0,
+      "policy_effective_wear": "20.0",
+      "Kmin": 131533.1833188025,
+      "Kmax": 165897.15930700288,
+      "owner_gain_rate": 34363.97598820037
+    },
+    {
+      "structure": "clock_benchmark",
+      "lambda": 0.5,
+      "kappa": 0.25,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 1.0,
+      "policy_effective_wear": "20.0",
+      "Kmin": 131533.1833188025,
+      "Kmax": 156362.13692224005,
+      "owner_gain_rate": 24828.95360343755
+    },
+    {
+      "structure": "pf_benchmark",
+      "lambda": 0.5,
+      "kappa": 0.0,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.8,
+      "policy_effective_wear": "20.0",
+      "Kmin": 167283.61418807576,
+      "Kmax": 221609.15399932204,
+      "owner_gain_rate": 54325.53981124627
+    },
+    {
+      "structure": "pf_benchmark",
+      "lambda": 0.5,
+      "kappa": 0.1,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.8,
+      "policy_effective_wear": "20.0",
+      "Kmin": 167283.61418807576,
+      "Kmax": 211623.47514063344,
+      "owner_gain_rate": 44339.860952557676
+    },
+    {
+      "structure": "pf_benchmark",
+      "lambda": 0.5,
+      "kappa": 0.25,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.8,
+      "policy_effective_wear": "20.0",
+      "Kmin": 167283.61418807576,
+      "Kmax": 199640.6605102072,
+      "owner_gain_rate": 32357.046322131442
+    },
+    {
+      "structure": "gross",
+      "lambda": 1.0,
+      "kappa": 0.0,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.7,
+      "policy_effective_wear": "66.66666667",
+      "Kmin": 93926.89361513173,
+      "Kmax": 165785.8789445434,
+      "owner_gain_rate": 71858.98532941166
+    },
+    {
+      "structure": "gross",
+      "lambda": 1.0,
+      "kappa": 0.1,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.7,
+      "policy_effective_wear": "66.66666667",
+      "Kmin": 93926.89361513173,
+      "Kmax": 157460.45417248175,
+      "owner_gain_rate": 63533.56055735002
+    },
+    {
+      "structure": "gross",
+      "lambda": 1.0,
+      "kappa": 0.25,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.7,
+      "policy_effective_wear": "66.66666667",
+      "Kmin": 93926.89361513173,
+      "Kmax": 147469.9444460078,
+      "owner_gain_rate": 53543.050830876076
+    },
+    {
+      "structure": "net_margin",
+      "lambda": 1.0,
+      "kappa": 0.0,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.9,
+      "policy_effective_wear": "20.0",
+      "Kmin": 104280.15584977368,
+      "Kmax": 209823.51335540693,
+      "owner_gain_rate": 105543.35750563325
+    },
+    {
+      "structure": "net_margin",
+      "lambda": 1.0,
+      "kappa": 0.1,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.9,
+      "policy_effective_wear": "20.0",
+      "Kmin": 104280.15584977368,
+      "Kmax": 200228.66267307661,
+      "owner_gain_rate": 95948.50682330293
+    },
+    {
+      "structure": "net_margin",
+      "lambda": 1.0,
+      "kappa": 0.25,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.9,
+      "policy_effective_wear": "20.0",
+      "Kmin": 104280.15584977368,
+      "Kmax": 188714.84185428027,
+      "owner_gain_rate": 84434.68600450658
+    },
+    {
+      "structure": "clock_benchmark",
+      "lambda": 1.0,
+      "kappa": 0.0,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 1.0,
+      "policy_effective_wear": "20.0",
+      "Kmin": 89223.35534329969,
+      "Kmax": 173843.01129430527,
+      "owner_gain_rate": 84619.65595100558
+    },
+    {
+      "structure": "clock_benchmark",
+      "lambda": 1.0,
+      "kappa": 0.1,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 1.0,
+      "policy_effective_wear": "20.0",
+      "Kmin": 89223.35534329969,
+      "Kmax": 165897.15930700288,
+      "owner_gain_rate": 76673.80396370319
+    },
+    {
+      "structure": "clock_benchmark",
+      "lambda": 1.0,
+      "kappa": 0.25,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 1.0,
+      "policy_effective_wear": "20.0",
+      "Kmin": 89223.35534329969,
+      "Kmax": 156362.13692224005,
+      "owner_gain_rate": 67138.78157894037
+    },
+    {
+      "structure": "pf_benchmark",
+      "lambda": 1.0,
+      "kappa": 0.0,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.8,
+      "policy_effective_wear": "20.0",
+      "Kmin": 112958.07437682946,
+      "Kmax": 221609.15399932204,
+      "owner_gain_rate": 108651.07962249257
+    },
+    {
+      "structure": "pf_benchmark",
+      "lambda": 1.0,
+      "kappa": 0.1,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.8,
+      "policy_effective_wear": "20.0",
+      "Kmin": 112958.07437682946,
+      "Kmax": 211623.47514063344,
+      "owner_gain_rate": 98665.40076380398
+    },
+    {
+      "structure": "pf_benchmark",
+      "lambda": 1.0,
+      "kappa": 0.25,
+      "outside_policy_effective_wear": "20.0",
+      "theta": 0.8,
+      "policy_effective_wear": "20.0",
+      "Kmin": 112958.07437682946,
+      "Kmax": 199640.6605102072,
+      "owner_gain_rate": 86682.58613337774
+    }
+  ],
+  "fixed_dispatch_floor_collar": [
+    {
+      "structure": "floor",
+      "quarterly_floor": 35000.0,
+      "quarterly_cap": null,
+      "premium_rate_owner_pays": 9643.835628871888,
+      "owner_es": 690628.9677860358,
+      "underwriter_es": 240493.8035747009,
+      "owner_sd": 531624.407991375
+    },
+    {
+      "structure": "collar",
+      "quarterly_floor": 35000.0,
+      "quarterly_cap": 85000.0,
+      "premium_rate_owner_pays": -4166.9073289978805,
+      "owner_es": 582830.6408110216,
+      "underwriter_es": 347768.26620907045,
+      "owner_sd": 397755.16819122474
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\caption{Grid sensitivity at central spread level and two ages. Quarterly margins in A\$ thousand; expected Bellman margin is independent of path-library sampling.}
+\label{tab:grid}
+\small
+\setlength{\tabcolsep}{4.4pt}
+\begin{tabularx}{\linewidth}{@{}rXrrr@{}}
+\toprule
+Age (years) & Grid step (MWh) & Exact adapted & Sample adapted & Sample hindsight \\
+\midrule
+0 & 0.500 & 57.0 & 56.3 & 66.2 \\
+0 & 0.250 & 57.0 & 56.3 & 66.2 \\
+0 & 0.125 & 57.0 & 56.3 & 66.2 \\
+9 & 0.500 & 51.1 & 50.7 & 61.4 \\
+9 & 0.250 & 51.8 & 51.1 & 61.6 \\
+9 & 0.125 & 52.1 & 51.5 & 61.6 \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize Sample comparison uses the same first 60 quarter paths for each grid size. Capacity is exactly preserved at the upper endpoint; both policies have zero initial and terminal SOC.\end{minipage}
+\end{table}

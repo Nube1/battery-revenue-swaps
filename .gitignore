@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+# Compiled dispatch kernel (built automatically from src/dispatch.cpp)
+*.so
+*.dSYM/
+# LaTeX
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+# Raster previews; the PDF figures are the versioned ones
+figures/*.png
+.DS_Store
+# Observed price files are rebuilt from the sources, not stored (see data/prices/README.md)
+data/prices/*.csv.gz

@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Full benchmark settlement at its own expected-value fixed rate. Basis mean and fixed rates in A\$ thousand/MW-year; standard deviations and centred ES in A\$ million/MW.}
+\label{tab:benchmark}
+\small
+\setlength{\tabcolsep}{4.4pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}
+\toprule
+Benchmark & Fixed $K$ & Basis mean & Owner SD & Owner ES & Writer ES \\
+\midrule
+No swap & 0.0 & 233.1 & 0.606 & 0.917 & 0.000 \\
+Clock & 173.8 & 59.3 & 0.170 & 0.255 & 0.684 \\
+Hindsight & 277.0 & -43.9 & 0.104 & 0.201 & 1.074 \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize Centred ES is the upper-tail mean of the mean-minus-realisation loss; at the benchmark mean quote it equals ES of actual underwriter loss. The no-swap row reports merchant margin risk.\end{minipage}
+\end{table}

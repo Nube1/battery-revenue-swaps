@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\caption{Policy break-even rates and underwriting outcomes, net-margin settlement. Rates in A\$ thousand/MW-year; NPV, VaR and ES in A\$ million/MW.}
+\label{tab:policies}
+\small
+\setlength{\tabcolsep}{4.4pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}
+\toprule
+Policy / quote and operation & Rate & NPV & 95\% VaR & 95\% ES \\
+\midrule
+Adapted optimal & 233.1 & -- & -- & -- \\
+Perfect foresight & 277.0 & -- & -- & -- \\
+Spike-blind & 230.4 & -- & -- & -- \\
+Clock & 173.8 & -- & -- & -- \\
+Adapted optimal / Adapted optimal & -- & -0.000 & 0.853 & 0.917 \\
+Perfect foresight / Adapted optimal & -- & -0.343 & 1.196 & 1.260 \\
+Adapted optimal / Spike-blind & -- & -0.022 & 0.869 & 0.933 \\
+Adapted optimal / Clock & -- & -0.464 & 1.096 & 1.147 \\
+Perfect foresight / Clock & -- & -0.807 & 1.439 & 1.490 \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize Loss frequencies in the five quote/operation rows are 53.4\%, 69.0\%, 54.6\%, 81.0\%, 96.7\%, respectively. A zero mean NPV does not imply a 50\% loss probability; the distribution can be skewed. These rates are estimated on the same simulated sample.\end{minipage}
+\end{table}

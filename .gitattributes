@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.pdf binary
+*.npz binary
+*.png binary
+results/*.json linguist-generated=true
+reference/*.json linguist-generated=true

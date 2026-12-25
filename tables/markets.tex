@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\caption{Out-of-sample results on observed prices, 2022 Q4 to 2025 Q4. Net margins in thousand local currency (A\$ or \pounds) per MW-year.}\label{tab:markets}
+\small
+\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}rrrrrrr@{}}
+\toprule
+& Forecast & Trained & Fixed & Hind- & Hindsight & Trained & Gross drop\\
+Region & policy & clock & clock & sight & premium & clock gap & at $\theta=0.8$\\
+\midrule
+New South Wales & 208.9 & 229.2 & 219.6 & 334.3 & 60.0\% & 9.7\% & 23.0\%\\
+Queensland & 253.0 & 265.8 & 261.9 & 315.0 & 24.5\% & 5.1\% & 18.5\%\\
+South Australia & 233.7 & 237.4 & 236.2 & 393.9 & 68.5\% & 1.6\% & 27.1\%\\
+Tasmania & 42.9 & 26.1 & 30.0 & 141.2 & 229.4\% & $-$39.0\% & 53.1\%\\
+Victoria & 152.7 & 158.9 & 163.5 & 256.5 & 68.0\% & 4.1\% & 43.9\%\\
+Australian average & 178.2 & 183.5 & 182.2 & 288.2 & 61.7\% & 3.0\% & 28.3\%\\
+\quad 95\% interval (\%) &  &  &  &  & [53, 72] & [$-$4, 9] & [24, 34]\\
+\midrule
+Great Britain & 21.8 & 24.7 & 1.4 & 59.0 & 170.9\% & 13.2\% & 63.9\%\\
+\quad 95\% interval (\%) &  &  &  &  & [127, 230] & [$-$25, 52] & [55, 73]\\
+\bottomrule
+\end{tabular*}
+\par\vspace{2pt}{\footnotesize\noindent The premium and gap are relative to the forecast policy. The forecast policy and trained clock use only the previous four quarters. Wear cost is A\$20/MWh in Australia and \pounds10/MWh in Great Britain. Intervals resample whole quarters, keeping regions together (5,000 replicates; 13 quarters).\par}
+\end{table}
